@@ -1,0 +1,83 @@
+:root {
+  font-family: "Space Mono", "Courier New", monospace;
+  color: #fbf3ff;
+  background: #10102b;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --ink: #fbf3ff;
+  --ink-soft: #e5d6f5;
+  --ink-muted: #c1acd8;
+  --plum-950: #0e1028;
+  --plum-900: #171733;
+  --plum-850: #25204f;
+  --plum-800: #362665;
+  --plum-glass: rgba(40, 25, 82, 0.88);
+  --pink: #ff8ed4;
+  --pink-bright: #ffb5eb;
+  --cyan: #68f5f2;
+  --cyan-bright: #c0ffff;
+  --lavender: #b79aff;
+  --peach: #ffb38f;
+  --magenta: #ed80ff;
+  --line: rgba(199, 171, 255, 0.48);
+  --line-cyan: rgba(104, 245, 242, 0.5);
+  --pixel: "Press Start 2P", "Courier New", monospace;
+  --body: "Space Mono", "Courier New", monospace;
+  --glow-pink: 0 0 14px rgba(255, 104, 208, 0.48), 0 0 38px rgba(225, 96, 255, 0.2);
+  --glow-cyan: 0 0 16px rgba(104, 255, 242, 0.4);
+  --radius-window: 16px;
+  --radius-panel: 13px;
+  --motion-soft: 8s;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background: var(--plum-950);
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button,
+a,
+input {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  color: inherit;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+[tabindex="0"]:focus-visible {
+  outline: 2px solid var(--cyan-bright);
+  outline-offset: 3px;
+}
+
+::selection {
+  color: #240c3c;
+  background: var(--cyan);
+}
+
+#root {
+  min-height: 100vh;
+}
